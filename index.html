@@ -1,20 +1,20 @@
-<!DOCTYPE html><html lang="id">
+<!DOCTYPE html>
+<html lang="id">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#10001b">
-<title>ZX OFFICIAL STORE</title><style>
+<title>ZX OFFICIAL STORE</title>
+
+<style>
 :root{
 --bg:#0b0012;
 --panel:#160024;
---panel2:#210033;
 --border:#3d1058;
 --purple:#d000ff;
---purple2:#9e00d8;
 --text:#f8eaff;
 --muted:#c4a8d4;
 --green:#00ef9b;
---yellow:#ffd52a;
 }
 
 *{
@@ -23,23 +23,19 @@ box-sizing:border-box;
 }
 
 html{
-width:100%;
 min-width:320px;
 scroll-behavior:smooth;
 -webkit-text-size-adjust:100%;
-text-size-adjust:100%;
 }
 
 body{
 margin:0;
-width:100%;
 min-width:320px;
 background:var(--bg);
 color:var(--text);
 font-family:Arial,Helvetica,sans-serif;
 min-height:100vh;
 overflow-x:hidden;
-font-size:16px;
 }
 
 body:before{
@@ -68,7 +64,6 @@ backdrop-filter:blur(14px);
 }
 
 .nav{
-width:100%;
 max-width:1100px;
 margin:auto;
 padding:13px clamp(12px,3vw,20px);
@@ -100,17 +95,14 @@ box-shadow:0 0 18px #b000ff45;
 font-size:23px;
 }
 
-.brand span{color:var(--purple)}
-
 .menu{
-width:48px;
-height:48px;
-flex-shrink:0;
+width:45px;
+height:45px;
 border:1px solid #59147b;
 background:#25003b;
 color:white;
-border-radius:16px;
-font-size:24px;
+border-radius:14px;
+font-size:22px;
 cursor:pointer;
 }
 
@@ -136,19 +128,13 @@ border-radius:20px;
 box-shadow:0 0 25px #ff000044;
 }
 
-.store-closed.show{
-display:block;
-}
+.store-closed.show{display:block}
 
-.closed-icon{
-font-size:34px;
-margin-bottom:10px;
-}
+.closed-icon{font-size:34px;margin-bottom:10px}
 
 .store-closed h2{
 color:#ff4545;
 font-size:clamp(20px,5vw,26px);
-font-weight:1000;
 margin:0 0 9px;
 }
 
@@ -172,91 +158,7 @@ font-weight:900;
 letter-spacing:1px;
 }
 
-/* INTRO */
-
-.intro{
-text-align:center;
-padding:25px 8px 22px;
-}
-
-.pill{
-display:inline-block;
-border:1px solid #65158a;
-background:#29003d;
-color:#d875ff;
-padding:7px 12px;
-border-radius:20px;
-font-size:10px;
-letter-spacing:1.5px;
-font-weight:bold;
-}
-
-h1{
-font-size:clamp(27px,6vw,42px);
-margin:16px 0 8px;
-letter-spacing:1px;
-}
-
-h1 span{
-color:var(--purple);
-text-shadow:0 0 20px #d000ff77;
-}
-
-.intro p{
-color:var(--muted);
-font-size:clamp(12px,3vw,14px);
-line-height:1.7;
-}
-
-/* PROMO */
-
-.promo-banner{
-position:relative;
-overflow:hidden;
-margin:15px 0 28px;
-padding:clamp(16px,4vw,23px) 15px;
-text-align:center;
-border:1px solid #d000ff;
-border-radius:22px;
-background:linear-gradient(130deg,#390052,#170024,#310044);
-box-shadow:0 0 25px #d000ff30;
-}
-
-.promo-label{
-display:inline-block;
-background:#ff1744;
-color:white;
-font-size:10px;
-font-weight:900;
-padding:6px 12px;
-border-radius:20px;
-letter-spacing:1px;
-}
-
-.promo-banner h2{
-font-size:clamp(19px,5vw,25px);
-margin:12px 0 5px;
-color:white;
-}
-
-.promo-percent{
-display:block;
-font-size:clamp(32px,9vw,42px);
-font-weight:1000;
-color:#ffe45c;
-text-shadow:0 0 20px #ffe45c66;
-}
-
-.promo-banner p{
-color:#d8b5e9;
-font-size:12px;
-line-height:1.7;
-margin:8px 0 0;
-}
-
-.promo-banner b{color:#00ef9b}
-
-/* GALLERY */
+/* GALERI */
 
 .gallery-section{margin:25px 0}
 
@@ -316,14 +218,13 @@ font-size:11px;
 margin-top:5px;
 }
 
-/* PRODUCTS */
+/* PRODUK */
 
 .products{
 display:grid;
 grid-template-columns:minmax(0,1fr);
 gap:clamp(12px,3vw,22px);
 margin-top:20px;
-width:100%;
 }
 
 .product{
@@ -337,7 +238,6 @@ background:linear-gradient(130deg,#190027f5,#100019f5);
 border:1px solid var(--border);
 border-radius:clamp(18px,5vw,28px);
 box-shadow:0 0 22px #b000ff0c;
-position:relative;
 overflow:hidden;
 }
 
@@ -504,9 +404,8 @@ border:1px solid #ff0000;
 display:flex;
 justify-content:center;
 align-items:center;
-gap:9px;
 width:100%;
-min-height:clamp(42px,12vw,49px);
+min-height:45px;
 border:0;
 border-radius:13px;
 background:linear-gradient(100deg,#c000f5,#e000ff);
@@ -518,13 +417,22 @@ cursor:pointer;
 box-shadow:0 0 20px #d000ff2b;
 }
 
-/* SOLD OUT */
+.buy:disabled{
+opacity:.75;
+cursor:not-allowed;
+}
+
+.buy.offline{
+background:linear-gradient(100deg,#410000,#790000);
+color:#ffaaaa;
+border:1px solid #ff3030;
+box-shadow:none;
+}
 
 .soldout-badge{
 display:inline-flex;
 align-items:center;
 justify-content:center;
-gap:6px;
 padding:8px 12px;
 border-radius:9px;
 background:linear-gradient(100deg,#790000,#e00000);
@@ -541,18 +449,13 @@ background:linear-gradient(100deg,#4a0000,#850000);
 color:#ffaaaa;
 border:1px solid #ff3030;
 box-shadow:none;
-opacity:.8;
-cursor:not-allowed;
 }
-
-/* TOKO LOCKED */
 
 .buy.store-locked{
 background:linear-gradient(100deg,#360000,#700000);
 color:#ffaaaa;
 border:1px solid #ff3030;
 box-shadow:none;
-cursor:not-allowed;
 }
 
 /* FOOTER */
@@ -725,10 +628,7 @@ font-size:23px;
 cursor:pointer;
 }
 
-.duration-options{
-display:grid;
-gap:10px;
-}
+.duration-options{display:grid;gap:10px}
 
 .duration-option{
 display:flex;
@@ -807,9 +707,7 @@ font-size:clamp(12px,3.5vw,14px);
 white-space:nowrap;
 }
 
-.soldout-price{
-color:#ff3030!important;
-}
+.soldout-price{color:#ff3030!important}
 
 .option-arrow{color:#c34aff;font-size:20px}
 
@@ -939,7 +837,6 @@ body.modal-open{overflow:hidden}
 body.light{
 --bg:#f6edff;
 --panel:#fff;
---panel2:#f4e2ff;
 --border:#d8b0ee;
 --text:#260033;
 --muted:#72527f;
@@ -963,37 +860,23 @@ body.light .gallery-caption{color:#260033}
 /* RESPONSIVE */
 
 @media(min-width:760px){
-main{
-padding-left:24px;
-padding-right:24px;
-}
-
-.products{
-grid-template-columns:repeat(2,minmax(0,1fr));
-}
-
+.products{grid-template-columns:repeat(2,minmax(0,1fr))}
 .product{
 grid-template-columns:112px minmax(0,1fr);
 padding:15px;
 gap:13px;
 }
-
 .art{height:112px}
 .brand{font-size:24px}
 }
 
 @media(max-width:350px){
-main{
-padding-left:8px;
-padding-right:8px;
-}
-
+main{padding-left:8px;padding-right:8px}
 .product{
 grid-template-columns:88px minmax(0,1fr);
 gap:9px;
 padding:10px;
 }
-
 .topline{align-items:flex-start}
 .brand{font-size:16px}
 }
@@ -1003,162 +886,299 @@ padding:10px;
 align-items:center;
 padding:20px;
 }
-
 .modal{
 border-radius:28px;
 max-height:85vh;
 }
-
 .modal-content{padding:26px}
 .duration-options{gap:12px}
 }
 
-img,button,.product,.gallery-card,.modal{
-max-width:100%;
-}
+img,button,.product,.gallery-card,.modal{max-width:100%}
+</style>
+</head>
 
-body,main,.products{
-overflow-wrap:break-word;
-}
+<body>
 
-</style></head><body><header>
-<div class="nav"><div class="brand">
+<header>
+<div class="nav">
+<div class="brand">
 <div class="logo">ZX</div>
-<div><span></span> OFFICIAL STORE</div>
-</div><button class="menu"
+<div>ZX OFFICIAL STORE</div>
+</div>
+
+<button class="menu"
 onclick="document.getElementById('produk').scrollIntoView({behavior:'smooth'})">
 ☰
 </button>
-
 </div>
-</header><main><!-- BANNER TOKO TUTUP --><div class="store-closed" id="storeClosed"><div class="closed-icon">🔴</div><h2>TOKO SEDANG TUTUP</h2><p>
+</header>
+
+<main>
+
+<div class="store-closed" id="storeClosed">
+<div class="closed-icon">🔴</div>
+<h2>TOKO SEDANG TUTUP</h2>
+<p>
 Mohon maaf, saat ini toko sedang tidak menerima pesanan.<br>
 Silakan kembali beberapa saat lagi.
-</p><div class="closed-label">ORDER TEMPORARILY CLOSED</div></div><!-- GALERI --><section class="gallery-section"><div class="gallery-title">GALERI DRIPCLIENT</div><div class="gallery-subtitle">
+</p>
+<div class="closed-label">ORDER TEMPORARILY CLOSED</div>
+</div>
+
+<!-- GALERI -->
+
+<section class="gallery-section">
+<div class="gallery-title">GALERI DRIPCLIENT</div>
+<div class="gallery-subtitle">
 ✦ CONTOH PRODUK DRIP WIRE & DRIP APKMOD ✦
-</div><div class="gallery-container"><div class="gallery-card">
+</div>
+
+<div class="gallery-container">
+
+<div class="gallery-card">
 <img src="wir.png" alt="DRIPCLIENT WIRE">
 <div class="gallery-caption">
 DRIP WIRE
 <span>✦ ANDROID NO ROOT</span>
 </div>
-</div><div class="gallery-card">
+</div>
+
+<div class="gallery-card">
 <img src="mod.png" alt="DRIPCLIENT APKMOD">
 <div class="gallery-caption">
 DRIP APKMOD
 <span>✦ ANDROID NO ROOT</span>
 </div>
-</div></div>
-</section><!-- PRODUK --><section class="products" id="produk"><!-- DRIP WIRE --><article class="product" data-product="WIRE"><div class="visual"><div class="art">
+</div>
+
+</div>
+</section>
+
+<!-- PRODUK -->
+
+<section class="products" id="produk">
+
+<!-- DRIP WIRE -->
+
+<article class="product" data-product="WIRE">
+
+<div class="visual">
+<div class="art">
 <img src="wire.png" alt="DRIP WIRE">
-</div><div class="duration-tag">◷ 4 DURASI</div><a class="download" href="#"
+</div>
+
+<div class="duration-tag">◷ 6 DURASI</div>
+
+<a class="download" href="#"
 onclick="downloadInfo('WIRE');return false;">
 ⇩ UNDUH APK
 </a>
+</div>
 
-</div><div class="details"><div class="topline"><span class="type">ANDROID NON ROOT</span>
+<div class="details">
+
+<div class="topline">
+<span class="type">ANDROID NON ROOT</span>
 
 <div class="price-box">
 <span class="discount-tag">DISKON UP TO 82%</span>
 <span class="price">Rp4.500</span>
-</div></div><h2>DRIP WIRE</h2><p class="desc">
+</div>
+</div>
+
+<h2>DRIP WIRE</h2>
+
+<p class="desc">
 Pilih masa aktif paket yang tersedia. Setiap durasi memiliki diskon berbeda.
-</p><div class="stats">
+</p>
+
+<div class="stats">
 <span class="rating">★ 5.0</span>
 <span>• 4.687 Terjual</span>
-</div><div class="status off">Offline</div><button class="buy" onclick="openOrder('WIRE')">
+</div>
+
+<div class="status off">Offline</div>
+
+<button class="buy" onclick="openOrder('WIRE')">
 🛒 BELI SEKARANG
-</button></div>
-</article><!-- DRIP APKMOD --><article class="product" data-product="APKMOD"><div class="visual"><div class="art">
+</button>
+
+</div>
+</article>
+
+<!-- DRIP APKMOD -->
+
+<article class="product" data-product="APKMOD">
+
+<div class="visual">
+<div class="art">
 <img src="apkmod.png" alt="DRIP APKMOD">
-</div><div class="duration-tag">◷ 3 DURASI</div><a class="download" href="#"
+</div>
+
+<div class="duration-tag">◷ 7 DURASI</div>
+
+<a class="download" href="#"
 onclick="downloadInfo('APKMOD');return false;">
 ⇩ UNDUH APK
 </a>
+</div>
 
-</div><div class="details"><div class="topline"><span class="type">ANDROID NON ROOT</span>
+<div class="details">
+
+<div class="topline">
+<span class="type">ANDROID NON ROOT</span>
 
 <div class="price-box">
 <span class="discount-tag">DISKON UP TO 83%</span>
 <span class="price">Rp4.500</span>
-</div></div><h2>DRIP APKMOD</h2><p class="desc">
+</div>
+</div>
+
+<h2>DRIP APKMOD</h2>
+
+<p class="desc">
 Pilih masa aktif paket yang tersedia. Setiap durasi memiliki diskon berbeda.
-</p><div class="stats">
-<span class="rating">★ 5.0</span>
+</p>
+
+<div class="stats">
+<span class="rating">★ 4.9</span>
 <span>• 3.989 Terjual</span>
-</div><div class="status on">Online</div><button class="buy" onclick="openOrder('APKMOD')">
-🛒 BELI SEKARANG
-</button></div>
-</article><!-- DRIP PROXY --><article class="product" data-product="PROXY"><div class="visual"><div class="art">
-<img src="proxy.png" alt="DRIP PROXY">
-</div><div class="duration-tag">◷ 3 DURASI</div><a class="download" href="#"
-onclick="downloadInfo('PROXY');return false;">
-⇩ UNDUH APK
-</a>
+</div>
 
-</div><div class="details"><div class="topline"><span class="type">ANDROID NON ROOT</span>
+<div class="status on">Online</div>
 
-<div class="price-box">
-<span class="discount-tag">DISKON 10%</span>
-<span class="price">PILIH DURASI</span>
-</div></div><h2>DRIP PROXY</h2><p class="desc">
-Pilih masa aktif paket yang tersedia. Setiap durasi memiliki diskon berbeda.
-</p><div class="stats">
-<span class="rating">★ 4.8</span>
-<span>• 3.789 Terjual</span>
-</div><div class="status off">Offline</div><button class="buy" onclick="openOrder('PROXY')">
+<button class="buy" onclick="openOrder('APKMOD')">
 🛒 BELI SEKARANG
-</button></div>
-</article></section><div class="notice" id="notice"></div></main><!-- MODAL ORDER --><div class="modal-backdrop" id="orderModal"
-onclick="backdropClose(event)"><section class="modal" role="dialog" aria-modal="true"><div class="modal-handle"></div><div class="steps"><div class="step active" id="stepOne">
+</button>
+
+</div>
+</article>
+
+</section>
+
+<div class="notice" id="notice"></div>
+
+</main>
+
+<!-- MODAL ORDER -->
+
+<div class="modal-backdrop" id="orderModal"
+onclick="backdropClose(event)">
+
+<section class="modal" role="dialog" aria-modal="true">
+
+<div class="modal-handle"></div>
+
+<div class="steps">
+
+<div class="step active" id="stepOne">
 <span class="step-num">1</span>
 <span>DURASI</span>
-</div><div class="step" id="stepTwo">
+</div>
+
+<div class="step" id="stepTwo">
 <span class="step-num">2</span>
 <span>KONFIRMASI</span>
-</div></div><div class="modal-content"><div class="modal-head"><div>
+</div>
+
+</div>
+
+<div class="modal-content">
+
+<div class="modal-head">
+
+<div>
 <div class="modal-eyebrow" id="modalEyebrow">
 ◷ PILIH DURASI
-</div><h3 id="modalTitle">DRIP WIRE</h3>
-</div><button class="close-modal" onclick="closeOrder()">×</button>
+</div>
+<h3 id="modalTitle">DRIP WIRE</h3>
+</div>
 
-</div><div id="durationView"><div class="duration-options" id="durationOptions"></div><button class="modal-next" id="nextButton" onclick="goConfirm()">
+<button class="close-modal" onclick="closeOrder()">×</button>
+
+</div>
+
+<div id="durationView">
+<div class="duration-options" id="durationOptions"></div>
+
+<button class="modal-next" id="nextButton" onclick="goConfirm()">
 LANJUTKAN →
-</button></div><div id="confirmView" style="display:none"><div class="confirm-box" id="confirmDetails"></div><button class="modal-next" onclick="confirmOrder()">
+</button>
+</div>
+
+<div id="confirmView" style="display:none">
+
+<div class="confirm-box" id="confirmDetails"></div>
+
+<button class="modal-next" onclick="confirmOrder()">
 LANJUT KE PEMBAYARAN →
-</button><button class="modal-back" onclick="backToDurations()">
+</button>
+
+<button class="modal-back" onclick="backToDurations()">
 ← KEMBALI PILIH DURASI
-</button></div><div id="qrisView" style="display:none"><div class="confirm-box" id="qrisOrderDetails"></div><div class="qris-card"><h3 style="margin:0">PEMBAYARAN QRIS</h3><div id="qrisTimer"
+</button>
+
+</div>
+
+<div id="qrisView" style="display:none">
+
+<div class="confirm-box" id="qrisOrderDetails"></div>
+
+<div class="qris-card">
+
+<h3 style="margin:0">PEMBAYARAN QRIS</h3>
+
+<div id="qrisTimer"
 style="margin:10px auto 4px;padding:10px 14px;
 max-width:240px;border-radius:12px;
 background:#fff0f0;border:1px solid #ff4545;
 color:#d00000;font-weight:900;font-size:18px">
 05:00
-</div><div id="qrisTimerText" class="qris-note"
+</div>
+
+<div id="qrisTimerText" class="qris-note"
 style="font-weight:bold;color:#c00000">
 Selesaikan pembayaran dalam 5 menit
-</div><div id="qrisImageArea">
+</div>
+
+<div id="qrisImageArea">
 <div class="qris-placeholder">
 PASANG GAMBAR QRIS KAMU
 <br>
 <small>Nama file: qris.png</small>
 </div>
-</div><div class="qris-note">
-Scan QRIS menggunakan aplikasi pembayaran
-yang mendukung QRIS. Pastikan nama penerima
-dan nominal benar sebelum membayar.
-</div></div><div class="qris-actions"><a class="qris-wa" id="qrisWhatsApp"
+</div>
+
+<div class="qris-note">
+Scan QRIS menggunakan aplikasi pembayaran yang mendukung QRIS.
+Pastikan nama penerima dan nominal benar sebelum membayar.
+</div>
+
+</div>
+
+<div class="qris-actions">
+<a class="qris-wa" id="qrisWhatsApp"
 href="#" target="_blank" rel="noopener">
 KIRIM BUKTI / KONFIRMASI VIA WHATSAPP
 </a>
+</div>
 
-</div></div></div>
+</div>
+
+</div>
 </section>
-</div><footer>
+</div>
+
+<footer>
 © 2026 <b>ZX STORE</b>
 <br>
 PREMIUM DIGITAL STORE • ALL RIGHTS RESERVED
-</footer><div class="floating"><a class="float-btn" id="waFloat"
+</footer>
+
+<div class="floating">
+
+<a class="float-btn" id="waFloat"
 href="#" aria-label="WhatsApp admin"
 onclick="order('TANYA LIST HARGA');return false;">
 ☏
@@ -1169,7 +1189,9 @@ onclick="document.body.classList.toggle('light')">
 ☼
 </button>
 
-</div><script>
+</div>
+
+<script>
 
 /* =================================
    PENGATURAN STORE
@@ -1177,40 +1199,55 @@ onclick="document.body.classList.toggle('light')">
 
 const pengaturan = {
 
-tokoTutup:false,
+  tokoTutup:false,
 
-nomorAdmin:"6289654613457",
+  nomorAdmin:"6289654613457",
 
-gambarQRIS:"qris.png"
+  gambarQRIS:"qris.png",
+
+  // UBAH STATUS PRODUK DI SINI
+  statusProduk:{
+
+    WIRE:"Offline",
+
+    APKMOD:"Offline"
+
+  }
 
 };
 
 const nomorAdmin=pengaturan.nomorAdmin;
 const gambarQRIS=pengaturan.gambarQRIS;
 
+
+/* =================================
+   LINK DOWNLOAD
+================================= */
+
 const linkUnduh = {
 
-WIRE:"https://dripwire.cc/",
+  WIRE:"https://dripwire.cc/",
 
-APKMOD:"https://whatsapp.com/channel/0029VbC4sFXGpLHUT3zqkA0s",
-
-PROXY:"https://whatsapp.com/channel/0029VbC4sFXGpLHUT3zqkA0s"
+  APKMOD:"https://whatsapp.com/channel/0029VbC4sFXGpLHUT3zqkA0s"
 
 };
 
-/* FORMAT HARGA */
+
+/* =================================
+   FORMAT HARGA
+================================= */
 
 function formatRupiah(harga){
-return "Rp " + harga.toLocaleString("id-ID");
+  return "Rp " + harga.toLocaleString("id-ID");
 }
 
 function ambilHarga(harga){
-return Number(harga.replace(/[^0-9]/g,""));
+  return Number(harga.replace(/[^0-9]/g,""));
 }
 
+
 /* =================================
-   DAFTAR PAKET + STOK
-   STOK 0 = SOLD OUT
+   DAFTAR PAKET DAN STOK
 ================================= */
 
 const paket = {
@@ -1220,22 +1257,22 @@ WIRE:[
 durasi:"3 Jam",
 harga:"Rp 5.000",
 diskon:10,
-stok:2.087,
+stok:2087,
 deskripsi:"Masa aktif 3 jam"
 },
 {
 durasi:"6 Jam",
 harga:"Rp 10.000",
 diskon:30,
-stok:1.422,
+stok:1422,
 deskripsi:"Masa aktif 6 jam"
 },
 {
 durasi:"12 Jam",
 harga:"Rp 15.000",
 diskon:20,
-stok:1.028,
-deskripsi:"Masa aktif 12 Jam"
+stok:1028,
+deskripsi:"Masa aktif 12 jam"
 },
 {
 durasi:"1 Hari",
@@ -1265,14 +1302,14 @@ APKMOD:[
 durasi:"3 Jam",
 harga:"Rp 5.000",
 diskon:10,
-stok:1.587,
+stok:1587,
 deskripsi:"Masa aktif 3 jam"
 },
 {
 durasi:"6 Jam",
 harga:"Rp 10.000",
 diskon:30,
-stok:1.122,
+stok:1122,
 deskripsi:"Masa aktif 6 jam"
 },
 {
@@ -1310,103 +1347,125 @@ diskon:83.5,
 stok:108,
 deskripsi:"Masa aktif 30 hari"
 }
-],
-
-PROXY:[
-{
-durasi:"1 Day",
-harga:"Rp 30.000",
-diskon:1,
-stok:1,
-deskripsi:"Masa aktif 1 hari"
-},
-{
-durasi:"3 Day",
-harga:"Rp 90.000",
-diskon:10,
-stok:0,
-deskripsi:"Masa aktif 3 hari"
-},
-{
-durasi:"7 Day",
-harga:"Rp 210.000",
-diskon:10,
-stok:0,
-deskripsi:"Masa aktif 7 hari"
-}
 ]
 
 };
 
-/* HITUNG DISKON */
+
+/* =================================
+   HITUNG DISKON
+================================= */
 
 function hitungDiskon(harga,persen){
-return Math.round(harga*(100-persen)/100);
+  return Math.round(harga*(100-persen)/100);
 }
 
 function ambilDataHarga(p){
 
-const normal=ambilHarga(p.harga);
-const promo=hitungDiskon(normal,p.diskon);
+  const normal=ambilHarga(p.harga);
+  const promo=hitungDiskon(normal,p.diskon);
 
-return {
-normal,
-promo,
-hemat:normal-promo,
-diskon:p.diskon
-};
+  return {
+    normal,
+    promo,
+    hemat:normal-promo,
+    diskon:p.diskon
+  };
 
 }
+
+
+/* =================================
+   VARIABEL ORDER
+================================= */
 
 let produkDipilih="WIRE";
 let durasiDipilih=0;
 
+
 /* =================================
-   SISTEM SOLD OUT
+   CEK STATUS ONLINE
+================================= */
+
+function produkOnline(nama){
+
+  return pengaturan.statusProduk[nama]==="Online";
+
+}
+
+
+/* =================================
+   PERINGATAN PRODUK OFFLINE
+================================= */
+
+function peringatanOffline(nama){
+
+  alert(
+    "⚠️ PRODUK SEDANG OFFLINE!\n\n"+
+    "DRIP "+nama+" BELUM TERSEDIA UNTUK DIBELI.\n\n"+
+    "Pesanan tidak dapat dilanjutkan.\n"+
+    "Silakan coba lagi nanti."
+  );
+
+}
+
+
+/* =================================
+   SISTEM SOLD OUT + ONLINE OFFLINE
 ================================= */
 
 function cekSoldOut(){
 
-document.querySelectorAll(".product").forEach(card=>{
+  document.querySelectorAll(".product").forEach(card=>{
 
-const nama=card.dataset.product;
-const daftar=paket[nama];
+    const nama=card.dataset.product;
+    const daftar=paket[nama];
 
-if(!daftar)return;
+    if(!daftar)return;
 
-const habis=daftar.every(p=>p.stok<=0);
+    const habis=daftar.every(p=>p.stok<=0);
 
-const tombol=card.querySelector(".buy");
-const status=card.querySelector(".status");
+    const tombol=card.querySelector(".buy");
+    const status=card.querySelector(".status");
 
-if(habis){
+    tombol.classList.remove("soldout","offline","store-locked");
 
-tombol.textContent="✕ SOLD OUT";
-tombol.classList.add("soldout");
-tombol.disabled=true;
+    if(habis){
 
-status.className="soldout-badge";
-status.textContent="SOLD OUT";
+      tombol.textContent="✕ SOLD OUT";
+      tombol.classList.add("soldout");
+      tombol.disabled=true;
 
-}else{
+      status.className="soldout-badge";
+      status.textContent="SOLD OUT";
 
-tombol.textContent="🛒 BELI SEKARANG";
-tombol.classList.remove("soldout");
-tombol.disabled=false;
+      return;
 
-if(nama==="PROXY"){
-status.className="status off";
-status.textContent="Offline";
-}else{
-status.className="status on";
-status.textContent="Online";
+    }
+
+    if(!produkOnline(nama)){
+
+      status.className="status off";
+      status.textContent="Offline";
+
+      tombol.textContent="LAGI DI PERBAIKI, MOHON TUNGGU SAMPE (ONLINE)";
+      tombol.classList.add("offline");
+      tombol.disabled=true;
+
+      return;
+
+    }
+
+    status.className="status on";
+    status.textContent="Online";
+
+    tombol.textContent="🛒 BELI SEKARANG";
+    tombol.disabled=false;
+
+  });
+
 }
 
-}
-
-});
-
-}
 
 /* =================================
    SISTEM TOKO TUTUP
@@ -1414,169 +1473,244 @@ status.textContent="Online";
 
 function cekStatusToko(){
 
-const banner=document.getElementById("storeClosed");
+  const banner=document.getElementById("storeClosed");
 
-const tombol=document.querySelectorAll(".product .buy");
+  const tombol=document.querySelectorAll(".product .buy");
 
-if(pengaturan.tokoTutup){
+  if(pengaturan.tokoTutup){
 
-banner.classList.add("show");
+    banner.classList.add("show");
 
-tombol.forEach(btn=>{
+    tombol.forEach(btn=>{
 
-btn.textContent="🔒 TOKO TUTUP";
-btn.classList.remove("soldout");
-btn.classList.add("store-locked");
-btn.disabled=true;
+      btn.textContent="🔒 TOKO TUTUP";
+      btn.classList.remove("soldout","offline");
+      btn.classList.add("store-locked");
+      btn.disabled=true;
 
-});
+    });
 
-}else{
+  }else{
 
-banner.classList.remove("show");
+    banner.classList.remove("show");
 
-tombol.forEach(btn=>{
-btn.classList.remove("store-locked");
-});
+    tombol.forEach(btn=>{
+      btn.classList.remove("store-locked");
+    });
 
-cekSoldOut();
+    cekSoldOut();
+
+  }
 
 }
 
-}
 
 /* =================================
-   MODAL ORDER
+   BUKA ORDER
 ================================= */
 
 function openOrder(produk){
 
-if(pengaturan.tokoTutup){
-alert("MOHON MAAF! TOKO SEDANG TUTUP.");
-return;
+  if(pengaturan.tokoTutup){
+
+    alert(
+      "🔴 MOHON MAAF!\n\n"+
+      "TOKO SEDANG TUTUP.\n"+
+      "PESANAN BELUM DAPAT DITERIMA."
+    );
+
+    return;
+
+  }
+
+  if(!paket[produk])return;
+
+  // CEK STATUS ONLINE
+  if(!produkOnline(produk)){
+
+    peringatanOffline(produk);
+    return;
+
+  }
+
+  if(paket[produk].every(p=>p.stok<=0)){
+
+    alert("❌ DRIP "+produk+" SEDANG SOLD OUT.");
+    return;
+
+  }
+
+  produkDipilih=produk;
+
+  const pertamaTersedia=paket[produk].findIndex(p=>p.stok>0);
+
+  durasiDipilih=pertamaTersedia;
+
+  document.getElementById("modalTitle").textContent="DRIP "+produk;
+
+  document.getElementById("modalEyebrow").textContent="◷ PILIH DURASI";
+
+  document.getElementById("durationView").style.display="block";
+  document.getElementById("confirmView").style.display="none";
+  document.getElementById("qrisView").style.display="none";
+
+  document.getElementById("stepOne").classList.add("active");
+  document.getElementById("stepTwo").classList.remove("active");
+
+  renderDurations();
+
+  document.getElementById("orderModal").classList.add("show");
+
+  document.body.classList.add("modal-open");
+
 }
 
-if(!paket[produk])return;
 
-if(paket[produk].every(p=>p.stok<=0)){
-alert("MAAF! DRIP "+produk+" SEDANG SOLD OUT.");
-return;
-}
-
-produkDipilih=produk;
-
-const pertamaTersedia=paket[produk].findIndex(p=>p.stok>0);
-
-durasiDipilih=pertamaTersedia;
-
-document.getElementById("modalTitle").textContent="DRIP "+produk;
-
-document.getElementById("modalEyebrow").textContent="◷ PILIH DURASI";
-
-document.getElementById("durationView").style.display="block";
-document.getElementById("confirmView").style.display="none";
-document.getElementById("qrisView").style.display="none";
-
-document.getElementById("stepOne").classList.add("active");
-document.getElementById("stepTwo").classList.remove("active");
-
-renderDurations();
-
-document.getElementById("orderModal").classList.add("show");
-
-document.body.classList.add("modal-open");
-
-}
-
-/* PILIH DURASI */
+/* =================================
+   PILIH DURASI
+================================= */
 
 function renderDurations(){
 
-const list=document.getElementById("durationOptions");
+  const list=document.getElementById("durationOptions");
 
-const next=document.getElementById("nextButton");
+  const next=document.getElementById("nextButton");
 
-list.innerHTML="";
+  list.innerHTML="";
 
-let tersedia=false;
+  let tersedia=false;
 
-paket[produkDipilih].forEach((p,index)=>{
+  paket[produkDipilih].forEach((p,index)=>{
 
-const habis=p.stok<=0;
+    const habis=p.stok<=0;
 
-const harga=ambilDataHarga(p);
+    const harga=ambilDataHarga(p);
 
-if(!habis)tersedia=true;
+    if(!habis)tersedia=true;
 
-const button=document.createElement("button");
+    const button=document.createElement("button");
 
-button.type="button";
+    button.type="button";
 
-button.className="duration-option"+
-(index===durasiDipilih?" selected":"")+
-(habis?" soldout":"");
+    button.className="duration-option"+
+      (index===durasiDipilih?" selected":"")+
+      (habis?" soldout":"");
 
-button.disabled=habis;
+    button.disabled=habis;
 
-button.innerHTML=`
+    button.innerHTML=`
 
-<span class="clock-icon">${habis?"✕":"◷"}</span>
+      <span class="clock-icon">
+        ${habis?"✕":"◷"}
+      </span>
 
-<span class="duration-info">
+      <span class="duration-info">
 
-<b>${p.durasi}</b>
+        <b>${p.durasi}</b>
 
-<small>
+        <small>
 
-${p.deskripsi}
+          ${p.deskripsi}
 
-<span class="stock ${habis?"soldout":""}">
-${habis?"SOLD OUT":"Stok: "+p.stok}
-</span>
+          <span class="stock ${habis?"soldout":""}">
+            ${habis?"SOLD OUT":"Stok: "+p.stok}
+          </span>
 
-<br>
+          <br>
 
-<span class="old-price">
-${formatRupiah(harga.normal)}
-</span>
+          <span>${formatRupiah(harga.normal)}</span>
 
-<span style="color:#ff405f;font-weight:bold">
--${harga.diskon}%
-</span>
+          <span style="color:#ff405f;font-weight:bold">
+            -${harga.diskon}%
+          </span>
 
-</small>
+        </small>
 
-</span>
+      </span>
 
-<span class="option-price ${habis?"soldout-price":""}">
-${habis?"SOLD OUT":formatRupiah(harga.promo)}
-</span>
+      <span class="option-price ${habis?"soldout-price":""}">
+        ${habis?"SOLD OUT":formatRupiah(harga.promo)}
+      </span>
 
-<span class="option-arrow">›</span>
+      <span class="option-arrow">›</span>
 
-`;
+    `;
 
-button.addEventListener("click",()=>{
+    button.addEventListener("click",()=>{
 
-if(habis)return;
+      if(habis)return;
 
-durasiDipilih=index;
+      durasiDipilih=index;
 
-renderDurations();
+      renderDurations();
 
-});
+    });
 
-list.appendChild(button);
+    list.appendChild(button);
 
-});
+  });
 
-next.disabled=!tersedia;
+  next.disabled=!tersedia;
 
-next.textContent=tersedia
-?"LANJUTKAN →"
-:"✕ SEMUA PAKET SOLD OUT";
+  next.textContent=tersedia
+    ?"LANJUTKAN →"
+    :"✕ SEMUA PAKET SOLD OUT";
 
 }
+
+
+/* =================================
+   CEK KEAMANAN PESANAN
+================================= */
+
+function cekKeamananPesanan(){
+
+  if(pengaturan.tokoTutup){
+
+    alert(
+      "🔴 TOKO SEDANG TUTUP!\n\n"+
+      "Pesanan tidak dapat dilanjutkan."
+    );
+
+    closeOrder();
+    return false;
+
+  }
+
+  if(!produkOnline(produkDipilih)){
+
+    alert(
+      "⚠️ PESANAN DIBATALKAN!\n\n"+
+      "DRIP "+produkDipilih+" SEKARANG OFFLINE.\n\n"+
+      "Pembelian tidak dapat dilanjutkan."
+    );
+
+    closeOrder();
+    cekStatusToko();
+
+    return false;
+
+  }
+
+  const daftar=paket[produkDipilih];
+
+  if(!daftar || !daftar[durasiDipilih] ||
+     daftar[durasiDipilih].stok<=0){
+
+    alert(
+      "❌ PAKET SUDAH SOLD OUT!\n\n"+
+      "Silakan pilih paket lain."
+    );
+
+    closeOrder();
+    return false;
+
+  }
+
+  return true;
+
+}
+
 
 /* =================================
    KONFIRMASI PESANAN
@@ -1584,150 +1718,140 @@ next.textContent=tersedia
 
 function goConfirm(){
 
-if(pengaturan.tokoTutup){
-alert("TOKO SEDANG TUTUP.");
-closeOrder();
-return;
-}
+  // CEK ULANG SEBELUM KONFIRMASI
+  if(!cekKeamananPesanan())return;
 
-const p=paket[produkDipilih][durasiDipilih];
+  const p=paket[produkDipilih][durasiDipilih];
 
-if(!p||p.stok<=0){
+  const harga=ambilDataHarga(p);
 
-alert("MAAF! PAKET INI SUDAH SOLD OUT.");
+  document.getElementById("confirmDetails").innerHTML=`
 
-renderDurations();
+    <div>Produk: <b>DRIP ${produkDipilih}</b></div>
 
-return;
+    <div>Durasi: <b>${p.durasi}</b></div>
 
-}
+    <div>Harga normal:
+      <b>${formatRupiah(harga.normal)}</b>
+    </div>
 
-const harga=ambilDataHarga(p);
+    <div>Diskon:
+      <b style="color:#00ef9b">${harga.diskon}%</b>
+    </div>
 
-document.getElementById("confirmDetails").innerHTML=`
+    <div>Hemat:
+      <b style="color:#00ef9b">${formatRupiah(harga.hemat)}</b>
+    </div>
 
-<div>Produk: <b>DRIP ${produkDipilih}</b></div>
+    <div class="confirm-total">
+      <span>Total pembayaran</span>
+      <strong>${formatRupiah(harga.promo)}</strong>
+    </div>
 
-<div>Durasi: <b>${p.durasi}</b></div>
+  `;
 
-<div>Harga normal:
-<b>${formatRupiah(harga.normal)}</b>
-</div>
+  document.getElementById("durationView").style.display="none";
 
-<div>Diskon:
-<b style="color:#00ef9b">${harga.diskon}%</b>
-</div>
+  document.getElementById("confirmView").style.display="block";
 
-<div>Hemat:
-<b style="color:#00ef9b">${formatRupiah(harga.hemat)}</b>
-</div>
+  document.getElementById("modalEyebrow").textContent="✓ KONFIRMASI PESANAN";
 
-<div class="confirm-total">
-<span>Total pembayaran</span>
-<strong>${formatRupiah(harga.promo)}</strong>
-</div>
-
-`;
-
-document.getElementById("durationView").style.display="none";
-
-document.getElementById("confirmView").style.display="block";
-
-document.getElementById("modalEyebrow").textContent="✓ KONFIRMASI PESANAN";
-
-document.getElementById("stepTwo").classList.add("active");
+  document.getElementById("stepTwo").classList.add("active");
 
 }
 
-/* KEMBALI KE DURASI */
+
+/* =================================
+   KEMBALI KE DURASI
+================================= */
 
 function backToDurations(){
 
-document.getElementById("durationView").style.display="block";
+  if(!cekKeamananPesanan())return;
 
-document.getElementById("confirmView").style.display="none";
+  document.getElementById("durationView").style.display="block";
 
-document.getElementById("modalEyebrow").textContent="◷ PILIH DURASI";
+  document.getElementById("confirmView").style.display="none";
 
-document.getElementById("stepTwo").classList.remove("active");
+  document.getElementById("modalEyebrow").textContent="◷ PILIH DURASI";
 
-renderDurations();
+  document.getElementById("stepTwo").classList.remove("active");
+
+  renderDurations();
 
 }
+
 
 /* =================================
    TIMER QRIS
 ================================= */
 
 let qrisCountdownInterval=null;
-
 let qrisEndsAt=0;
 
 function stopQrisTimer(){
 
-if(qrisCountdownInterval){
+  if(qrisCountdownInterval){
 
-clearInterval(qrisCountdownInterval);
+    clearInterval(qrisCountdownInterval);
 
-qrisCountdownInterval=null;
+    qrisCountdownInterval=null;
 
-}
+  }
 
 }
 
 function startQrisTimer(){
 
-stopQrisTimer();
+  stopQrisTimer();
 
-qrisEndsAt=Date.now()+5*60*1000;
+  qrisEndsAt=Date.now()+5*60*1000;
 
-const timer=document.getElementById("qrisTimer");
+  const timer=document.getElementById("qrisTimer");
 
-const timerText=document.getElementById("qrisTimerText");
+  const timerText=document.getElementById("qrisTimerText");
 
-const area=document.getElementById("qrisImageArea");
+  const wa=document.getElementById("qrisWhatsApp");
 
-const wa=document.getElementById("qrisWhatsApp");
+  if(!timer||!timerText||!wa)return;
 
-if(!timer||!timerText||!area||!wa)return;
+  wa.style.pointerEvents="auto";
+  wa.style.opacity="1";
 
-wa.style.pointerEvents="auto";
+  const tick=()=>{
 
-wa.style.opacity="1";
+    const left=Math.max(0,qrisEndsAt-Date.now());
 
-const tick=()=>{
+    const mm=String(Math.floor(left/60000)).padStart(2,"0");
 
-const left=Math.max(0,qrisEndsAt-Date.now());
+    const ss=String(Math.floor((left%60000)/1000)).padStart(2,"0");
 
-const mm=String(Math.floor(left/60000)).padStart(2,"0");
+    timer.textContent=mm+":"+ss;
 
-const ss=String(Math.floor((left%60000)/1000)).padStart(2,"0");
+    if(left<=0){
 
-timer.textContent=mm+":"+ss;
+      stopQrisTimer();
 
-if(left<=0){
+      timer.textContent="00:00";
 
-stopQrisTimer();
+      timerText.textContent="WAKTU HABIS — SILAKAN BUAT PESANAN BARU";
 
-timer.textContent="00:00";
+      wa.style.pointerEvents="none";
 
-timerText.textContent="WAKTU HABIS — SILAKAN BUAT PESANAN BARU";
+      wa.style.opacity=".45";
 
-wa.style.pointerEvents="none";
+    }
 
-wa.style.opacity=".45";
+  };
 
-}
+  timerText.textContent="Selesaikan pembayaran dalam 5 menit";
 
-};
+  tick();
 
-timerText.textContent="Selesaikan pembayaran dalam 5 menit";
-
-tick();
-
-qrisCountdownInterval=setInterval(tick,250);
+  qrisCountdownInterval=setInterval(tick,250);
 
 }
+
 
 /* =================================
    PEMBAYARAN QRIS
@@ -1735,103 +1859,80 @@ qrisCountdownInterval=setInterval(tick,250);
 
 function confirmOrder(){
 
-if(pengaturan.tokoTutup){
+  // CEK ULANG SEBELUM PEMBAYARAN
+  if(!cekKeamananPesanan())return;
 
-alert("TOKO SEDANG TUTUP. PEMBAYARAN TIDAK DAPAT DILANJUTKAN.");
+  const p=paket[produkDipilih][durasiDipilih];
 
-closeOrder();
+  const harga=ambilDataHarga(p);
 
-return;
+  document.getElementById("confirmView").style.display="none";
 
-}
+  document.getElementById("qrisView").style.display="block";
 
-const p=paket[produkDipilih][durasiDipilih];
+  document.getElementById("modalEyebrow").textContent="▣ PEMBAYARAN QRIS";
 
-if(!p||p.stok<=0){
+  document.getElementById("qrisOrderDetails").innerHTML=`
 
-alert("MAAF! PAKET INI SUDAH SOLD OUT.");
+    <div>Produk: <b>DRIP ${produkDipilih}</b></div>
 
-closeOrder();
+    <div>Durasi: <b>${p.durasi}</b></div>
 
-return;
+    <div>Harga normal:
+      <b>${formatRupiah(harga.normal)}</b>
+    </div>
 
-}
+    <div>Diskon:
+      <b style="color:#00ef9b">${harga.diskon}%</b>
+    </div>
 
-const harga=ambilDataHarga(p);
+    <div>Hemat:
+      <b style="color:#00ef9b">${formatRupiah(harga.hemat)}</b>
+    </div>
 
-document.getElementById("confirmView").style.display="none";
+    <div>Total pembayaran:
+      <b style="color:#00ef9b">${formatRupiah(harga.promo)}</b>
+    </div>
 
-document.getElementById("qrisView").style.display="block";
+  `;
 
-document.getElementById("modalEyebrow").textContent="▣ PEMBAYARAN QRIS";
+  const area=document.getElementById("qrisImageArea");
 
-document.getElementById("qrisOrderDetails").innerHTML=`
+  area.innerHTML="";
 
-<div>Produk: <b>DRIP ${produkDipilih}</b></div>
+  const img=document.createElement("img");
 
-<div>Durasi: <b>${p.durasi}</b></div>
+  img.src=gambarQRIS;
 
-<div>Harga normal:
-<b>${formatRupiah(harga.normal)}</b>
-</div>
+  img.alt="QRIS Pembayaran";
 
-<div>Diskon:
-<b style="color:#00ef9b">${harga.diskon}%</b>
-</div>
+  const placeholder=document.createElement("div");
 
-<div>Hemat:
-<b style="color:#00ef9b">${formatRupiah(harga.hemat)}</b>
-</div>
+  placeholder.className="qris-placeholder";
 
-<div>Total pembayaran:
-<b style="color:#00ef9b">${formatRupiah(harga.promo)}</b>
-</div>
+  placeholder.style.display="none";
 
-`;
+  placeholder.innerHTML=`
+    GAMBAR QRIS TIDAK DITEMUKAN
+    <br>
+    <small>
+    Pastikan file qris.png ada satu folder dengan index.html
+    </small>
+  `;
 
-const area=document.getElementById("qrisImageArea");
+  img.addEventListener("error",()=>{
 
-area.innerHTML="";
+    img.style.display="none";
 
-const img=document.createElement("img");
+    placeholder.style.display="grid";
 
-img.src=gambarQRIS;
+  });
 
-img.alt="QRIS Pembayaran";
+  area.appendChild(img);
 
-const placeholder=document.createElement("div");
+  area.appendChild(placeholder);
 
-placeholder.className="qris-placeholder";
-
-placeholder.style.display="none";
-
-placeholder.innerHTML=`
-
-GAMBAR QRIS TIDAK DITEMUKAN
-
-<br>
-
-<small>
-Pastikan file qris.png ada satu folder dengan index.html
-</small>
-
-`;
-
-img.addEventListener("error",()=>{
-
-img.style.display="none";
-
-placeholder.style.display="grid";
-
-});
-
-area.appendChild(img);
-
-area.appendChild(placeholder);
-
-/* PESAN WHATSAPP */
-
-const pesan=`
+  const pesan=`
 
 MIN, SAYA MAU KONFIRMASI PEMBAYARAN QRIS.
 
@@ -1851,14 +1952,14 @@ Saya akan mengirim bukti pembayaran.
 
 `;
 
-document.getElementById("qrisWhatsApp").href=
+  document.getElementById("qrisWhatsApp").href=
+    "https://wa.me/"+nomorAdmin+
+    "?text="+encodeURIComponent(pesan);
 
-"https://wa.me/"+nomorAdmin+
-"?text="+encodeURIComponent(pesan);
-
-startQrisTimer();
+  startQrisTimer();
 
 }
+
 
 /* =================================
    TUTUP MODAL
@@ -1866,23 +1967,24 @@ startQrisTimer();
 
 function closeOrder(){
 
-stopQrisTimer();
+  stopQrisTimer();
 
-document.getElementById("orderModal").classList.remove("show");
+  document.getElementById("orderModal").classList.remove("show");
 
-document.body.classList.remove("modal-open");
+  document.body.classList.remove("modal-open");
 
 }
 
 function backdropClose(event){
 
-if(event.target.id==="orderModal"){
+  if(event.target.id==="orderModal"){
 
-closeOrder();
+    closeOrder();
+
+  }
 
 }
 
-}
 
 /* =================================
    WHATSAPP
@@ -1890,34 +1992,32 @@ closeOrder();
 
 function order(produk){
 
-if(pengaturan.tokoTutup){
+  if(pengaturan.tokoTutup){
 
-alert("MOHON MAAF! TOKO SEDANG TUTUP.");
+    alert("MOHON MAAF! TOKO SEDANG TUTUP.");
 
-return;
+    return;
 
-}
+  }
 
-if(paket[produk]){
+  if(paket[produk]){
 
-openOrder(produk);
+    openOrder(produk);
 
-return;
+    return;
 
-}
+  }
 
-window.open(
-
-"https://wa.me/"+nomorAdmin+
-"?text="+encodeURIComponent(
-"MIN, SAYA MAU MINTA LIST HARGA DRIP CLIENT."
-),
-
-"_blank"
-
-);
+  window.open(
+    "https://wa.me/"+nomorAdmin+
+    "?text="+encodeURIComponent(
+      "MIN, SAYA MAU MINTA LIST HARGA DRIP CLIENT."
+    ),
+    "_blank"
+  );
 
 }
+
 
 /* =================================
    DOWNLOAD APK
@@ -1925,19 +2025,20 @@ window.open(
 
 function downloadInfo(produk){
 
-const link=linkUnduh[produk];
+  const link=linkUnduh[produk];
 
-if(link&&link.trim()){
+  if(link&&link.trim()){
 
-window.open(link,"_blank");
+    window.open(link,"_blank");
 
-}else{
+  }else{
 
-showNotice("Link unduh "+produk+" belum diatur.");
+    showNotice("Link unduh "+produk+" belum diatur.");
+
+  }
 
 }
 
-}
 
 /* =================================
    NOTIFICATION
@@ -1945,18 +2046,19 @@ showNotice("Link unduh "+produk+" belum diatur.");
 
 function showNotice(message){
 
-const el=document.getElementById("notice");
+  const el=document.getElementById("notice");
 
-el.textContent=message;
+  el.textContent=message;
 
-el.style.display="block";
+  el.style.display="block";
 
-el.scrollIntoView({
-behavior:"smooth",
-block:"center"
-});
+  el.scrollIntoView({
+    behavior:"smooth",
+    block:"center"
+  });
 
 }
+
 
 /* =================================
    KEYBOARD
@@ -1964,13 +2066,14 @@ block:"center"
 
 document.addEventListener("keydown",event=>{
 
-if(event.key==="Escape"){
+  if(event.key==="Escape"){
 
-closeOrder();
+    closeOrder();
 
-}
+  }
 
 });
+
 
 /* =================================
    JALANKAN SISTEM
@@ -1980,5 +2083,7 @@ cekSoldOut();
 
 cekStatusToko();
 
-</script></body>
+</script>
+
+</body>
 </html>
